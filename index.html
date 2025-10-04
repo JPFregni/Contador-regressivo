@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Contador Regressivo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="theme-selector">
+    <select id="tema" onchange="trocarTema()">
+      <option value="claro">🌞 Claro</option>
+      <option value="escuro">🌚 Escuro</option>
+      <option value="auto">🌓 Automático</option>
+    </select>
+  </div>
+
+  <h1>⏰ Contador Regressivo</h1>
+
+  <div class="container">
+    <div>
+      <a id="whatsappBtn" class="btn-whatsapp" target="_blank">Compartilhar no WhatsApp</a>
+      <button class="btn-novo" onclick="abrirModal()">➕ Criar nova contagem</button>
+    </div>
+    <div id="mensagemDisplay"></div>
+    <div id="contador"></div>
+    <div id="linkGerado"></div>
+  </div>
+
+  <!-- Modal para criar nova contagem -->
+  <div class="modal" id="modalNova">
+    <div class="modal-content">
+      <h3 style="margin-top:0;">Nova Contagem</h3>
+      <input type="datetime-local" id="novaData">
+      <textarea id="novaMensagem" placeholder="Mensagem personalizada"></textarea>
+      <button onclick="criarNovaContagem()">Criar</button>
+      <button onclick="fecharModal()" class="btn-cancelar">Cancelar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
